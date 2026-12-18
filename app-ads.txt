@@ -1,0 +1,6 @@
+# SavageHouse authorized digital sellers (IAB Tech Lab app-ads.txt)
+# After AppLovin MAX / AdMob account approval, paste the exact lines from:
+#   AppLovin Dashboard -> Account -> General -> app-ads.txt Info
+# Example format:
+# applovin.com, <YOUR_PUBLISHER_ID>, DIRECT, f08c47fec0942fa0
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
